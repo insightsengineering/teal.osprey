@@ -239,4 +239,54 @@ describe("tm_g_patient_profile module works using", {
       }
     )
   })
+
+  it("returns a patient-profile plot using all datasets and variables", {
+    all_data <- within(data, {
+      ADLB <- dplyr::mutate(ADLB, LBSTRESN = AVAL)
+    })
+    mod <- suppressWarnings(
+      tm_g_patient_profile(
+        patient_id = patient_id_picks,
+        sl_dataname = "ADSL",
+        ex_dataname = "ADEX",
+        ae_dataname = "ADAE",
+        rs_dataname = "ADRS",
+        cm_dataname = "ADCM",
+        lb_dataname = "ADLB",
+        sl_start_date = sl_start_date_picks,
+        ex_var = ex_var_picks,
+        ae_var = variables(choices = "AEDECOD", selected = "AEDECOD"),
+        ae_line_col_var = variables(choices = "AESER", selected = "AESER"),
+        ae_line_col_opt = c("Y" = "red", "N" = "blue"),
+        rs_var = variables(choices = "PARAMCD", selected = "PARAMCD"),
+        cm_var = variables(choices = "CMDECOD", selected = "CMDECOD"),
+        lb_var = variables(choices = "LBTESTCD", selected = "LBTESTCD")
+      ),
+      classes = "picks_delayed"
+    )
+
+    testServer(
+      mod$server,
+      args = c(list(id = "test_id", data = shiny::reactive(all_data)), mod$server_args),
+      expr = {
+        session$setInputs(
+          select_ADaM = c("ADEX", "ADAE", "ADRS", "ADCM", "ADLB"),
+          lb_var_show = c("ALT", "CRP", "IGA"),
+          x_limit = "-28, 750"
+        )
+        result <- session$returned()
+        expect_s4_class(result, "teal_data")
+        expect_s3_class(result[["plot"]], "ggplot")
+        patient <- result[["ADSL"]]$USUBJID
+        expect_length(patient, 1L)
+        for (domain in c("ex", "ae", "rs", "cm", "lb")) {
+          domain_data <- result[[domain]]$data
+          expect_true(nrow(domain_data) > 0L, info = domain)
+          expect_true(all(domain_data$USUBJID == patient), info = domain)
+        }
+        expect_equal(result[["ae"]]$line_col_opt, c("Y" = "red", "N" = "blue"))
+        expect_true(all(result[["lb"]]$var %in% c("ALT", "CRP", "IGA")))
+      }
+    )
+  })
 })
