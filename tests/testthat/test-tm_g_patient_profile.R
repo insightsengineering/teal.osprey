@@ -127,10 +127,36 @@ describe("tm_g_patient_profile module creation", {
   it("produces a valid ui", {
     mod <- suppressWarnings(
       tm_g_patient_profile(
+        patient_id = patient_id_picks,
         sl_dataname = "ADSL",
         ex_dataname = "ADEX",
+        ae_dataname = "ADAE",
+        rs_dataname = "ADRS",
+        cm_dataname = "ADCM",
+        lb_dataname = "ADLB",
         sl_start_date = sl_start_date_picks,
-        ex_var = ex_var_picks
+        ex_var = ex_var_picks,
+        ae_var = variables(
+          choices = c("AEDECOD", "AESOC"),
+          selected = "AEDECOD"
+        ),
+        ae_line_col_var = variables(
+          choices = c("AESER", "AEREL"),
+          selected = "AESER"
+        ),
+        ae_line_col_opt = c("Y" = "red", "N" = "blue"),
+        rs_var = variables(
+          choices = "PARAMCD",
+          selected = "PARAMCD"
+        ),
+        cm_var = variables(
+          choices = c("CMDECOD", "CMCAT"),
+          selected = "CMDECOD"
+        ),
+        lb_var = variables(
+          choices = c("LBTESTCD", "LBCAT"),
+          selected = "LBTESTCD"
+        )
       ),
       classes = "picks_delayed"
     )
@@ -189,49 +215,28 @@ describe("tm_g_patient_profile module works using", {
 
   join_keys(data) <- default_cdisc_join_keys[names(data)]
 
-  # it("choices_selected", {
-  #   mod <- suppressWarnings(
-  #     tm_g_patient_profile(
-  #       label = "Patient Profile Plot",
-  #       patient_id = patient_id_cs,
-  #       sl_dataname = "ADSL",
-  #       ex_dataname = "ADEX",
-  #       ex_var = ex_var_cs,
-  #       sl_start_date = sl_start_date_cs,
-  #       plot_height = c(1200, 400, 5000)
-  #     ),
-  #     classes = c("picks_delayed", "lifecycle_warning_deprecated")
-  #   )
+  it("returns patient-profile data and a plot using teal.picks", {
+    mod <- suppressWarnings(
+      tm_g_patient_profile(
+        patient_id = patient_id_picks,
+        sl_dataname = "ADSL",
+        ex_dataname = "ADEX",
+        sl_start_date = sl_start_date_picks,
+        ex_var = ex_var_picks
+      ),
+      classes = "picks_delayed"
+    )
 
-  #   testServer(
-  #     mod$server,
-  #     args = c(list(id = "test_id", data = shiny::reactive(data)), mod$server_args),
-  #     expr = {
-  #       session$setInputs(select_ADaM = "ADEX", x_limit = "-28, 750")
-  #       session$flushReact()
-  #       expect_no_error(session$returned())
-  #     }
-  #   )
-  # })
-
-  # it("teal.picks", {
-  #   mod <- suppressWarnings(tm_g_patient_profile(
-  #     label = "Patient Profile Plot",
-  #     patient_id = patient_id_picks,
-  #     sl_dataname = "ADSL",
-  #     ex_dataname = "ADEX",
-  #     sl_start_date = sl_start_date_picks,
-  #     ex_var = ex_var_picks,
-  #     plot_height = c(1200, 400, 5000)
-  #   ), classes = "picks_delayed")
-
-  #   testServer(
-  #     mod$server,
-  #     args = c(list(id = "test_id", data = shiny::reactive(data)), mod$server_args),
-  #     expr = {
-  #       session$setInputs(select_ADaM = "ADEX", x_limit = "-28, 750")
-  #       expect_no_error(session$returned())
-  #     }
-  #   )
-  # })
+    testServer(
+      mod$server,
+      args = c(list(id = "test_id", data = shiny::reactive(data)), mod$server_args),
+      expr = {
+        session$setInputs(select_ADaM = "ADEX", x_limit = "-28, 750")
+        result <- session$returned()
+        expect_s4_class(result, "teal_data")
+        expect_s3_class(result[["plot"]], "ggplot")
+        expect_equal(nrow(result[["ADSL"]]), 1L)
+      }
+    )
+  })
 })

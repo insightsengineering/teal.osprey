@@ -1110,7 +1110,6 @@ srv_g_patient_profile <- function(id,
               xlab = "Study Day",
               title = paste("Patient Profile: ", patient_id)
             )
-            plot
           },
           env = list(
             patient_id = patient_id_selected,

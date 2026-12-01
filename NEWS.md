@@ -1,5 +1,8 @@
 # teal.osprey 0.5.1.9002
 
+### Bug fixes
+- Removed a redundant plot expression in `tm_g_patient_profile()` that caused dependency parsing to fail under coverage instrumentation.
+
 # teal.osprey 0.5.1
 
 ### Miscellaneous
