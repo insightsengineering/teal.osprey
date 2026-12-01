@@ -266,14 +266,14 @@ describe("tm_g_butterfly module creation", {
     mod <- suppressWarnings(tm_g_butterfly(
       label = "Butterfly Plot",
       dataname = "ADAE",
-             facet_var = variables(
-         choices = c("RACE", "SEX", "ARM"),
-         selected = NULL
-       ),
-       filter_var = variables(
+      facet_var = variables(
+        choices = c("RACE", "SEX", "ARM"),
+        selected = NULL
+      ),
+      filter_var = variables(
         choices = "DTHFL",
         selected = "DTHFL"
-       )
+      )
     ), classes = "picks_delayed")
     testServer(
       mod$server,

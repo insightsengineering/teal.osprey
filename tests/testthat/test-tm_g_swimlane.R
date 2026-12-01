@@ -115,7 +115,8 @@ describe("tm_g_swimlane module creation", {
         marker_color_var = marker_color_var_picks,
         marker_color_opt = marker_color_opt,
         anno_txt_var = anno_txt_var_picks
-      ), classes = "picks_delayed"
+      ),
+      classes = "picks_delayed"
     )
     ui <- do.call(mod$ui, c(list(id = "test"), mod$ui_args))
     expect_s3_class(ui, "shiny.tag.list")
