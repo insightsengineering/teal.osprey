@@ -102,6 +102,25 @@ describe("tm_g_swimlane module creation", {
     expect_identical(mod$server, srv_g_swimlane)
   })
 
+  it("produces a valid ui", {
+    mod <- suppressWarnings(
+      tm_g_swimlane(
+        label = "Swimlane",
+        dataname = "ADRS",
+        bar_var = bar_var_picks,
+        bar_color_var = bar_color_var_picks,
+        marker_pos_var = marker_pos_var_picks,
+        marker_shape_var = marker_shape_var_picks,
+        marker_shape_opt = marker_shape_opt,
+        marker_color_var = marker_color_var_picks,
+        marker_color_opt = marker_color_opt,
+        anno_txt_var = anno_txt_var_picks
+      ), classes = "picks_delayed"
+    )
+    ui <- do.call(mod$ui, c(list(id = "test"), mod$ui_args))
+    expect_s3_class(ui, "shiny.tag.list")
+  })
+
   it("accepts (optionally) NULL argument as module argument", {
     mod <- tm_g_swimlane(
       label = "Test - Swimlane",

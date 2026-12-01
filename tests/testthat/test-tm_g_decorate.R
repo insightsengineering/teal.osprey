@@ -14,4 +14,9 @@ describe("srv_g_decorate creation", {
       }
     )
   })
+
+  it("ui_g_decorate produces a valid ui", {
+    ui <- ui_g_decorate(id = "test")
+    expect_s3_class(ui, "shiny.tag.list")
+  })
 })

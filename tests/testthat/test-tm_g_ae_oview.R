@@ -157,4 +157,13 @@ describe("tm_g_ae_oview module creation", {
       }
     )
   })
+
+  it("creates a valid ui", {
+    mod <- suppressWarnings(tm_g_ae_oview(
+      label = "AE Overview",
+      dataname = "ADAE",
+    ), classes = "picks_delayed")
+    ui <- do.call(mod$ui, c(list(id = "test"), mod$ui_args))
+    expect_s3_class(ui, "shiny.tag.list")
+  })
 })

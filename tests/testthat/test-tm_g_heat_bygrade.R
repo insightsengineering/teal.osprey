@@ -168,6 +168,15 @@ describe("tm_g_heat_bygrade module creation", {
     expect_s3_class(mod, "teal_module")
   })
 
+  it("produces a valid ui", {
+    mod <- suppressWarnings(
+      tm_g_heat_bygrade(label = "Heat", sl_dataname = "ADSL", ex_dataname = "ADEX", ae_dataname = "ADAE"),
+      classes = "picks_delayed"
+    )
+    ui <- do.call(mod$ui, c(list(id = "test"), mod$ui_args))
+    expect_s3_class(ui, "shiny.tag.list")
+  })
+
   it("creates a teal module using choices_selected with conmed", {
     mod <- suppressWarnings(
       tm_g_heat_bygrade(
@@ -329,6 +338,34 @@ describe("tm_g_heat_bygrade module creation", {
       mod$server,
       args = c(list(id = "test_id", data = shiny::reactive(data)), mod$server_args),
       expr = {
+        expect_no_error(session$returned())
+      }
+    )
+  })
+
+  it("works with picks with conmed and plotting plot_cm", {
+    mod <- suppressWarnings(
+      tm_g_heat_bygrade(
+        label = "Heatmap by grade",
+        sl_dataname = "ADSL",
+        ex_dataname = "ADEX",
+        ae_dataname = "ADAE",
+        cm_dataname = "ADCM",
+        id_var = id_var_picks,
+        visit_var = visit_var_picks,
+        ongo_var = ongo_var_picks,
+        anno_var = anno_var_picks_multiple,
+        heat_var = heat_var_picks,
+        conmed_var = conmed_var_picks
+      ),
+      classes = "picks_delayed"
+    )
+
+    testServer(
+      mod$server,
+      args = c(list(id = "test_id", data = shiny::reactive(data)), mod$server_args),
+      expr = {
+        session$setInputs(plot_cm = TRUE, conmed_level = c("medname B_1/4", "medname B_2/4"))
         expect_no_error(session$returned())
       }
     )
