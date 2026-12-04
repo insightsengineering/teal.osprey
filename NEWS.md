@@ -1,4 +1,8 @@
-# teal.osprey 0.5.1.9003
+# teal.osprey 0.5.2
+
+### Miscellaneous
+- Remove unused utils functions.
+- Improve test coverage up to more 90% that R code.
 
 ### Bug fixes
 - Removed a redundant plot expression in `tm_g_patient_profile()` that caused dependency parsing to fail under coverage instrumentation.

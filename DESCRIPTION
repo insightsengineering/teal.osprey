@@ -1,9 +1,9 @@
 Package: teal.osprey
 Title: 'teal' Modules for TLG Functions in Osprey
-Version: 0.5.1.9003
+Version: 0.5.2
 Date: 2026-12-04
 Authors@R: c(
-    person("Nina", "Qi", , "qit3@gene.com", role = c("aut", "cre")),
+    person("Nina", "Qi", , "qit3@gene.com", role = "aut"),
     person("Dawid", "Kaledkowski", , "dawid.kaledkowski@roche.com", role = "aut"),
     person("Chendi", "Liao", , "chendi.liao@roche.com", role = "aut"),
     person("Liming", "Li", , "liming.li@roche.com", role = "aut"),
@@ -11,6 +11,8 @@ Authors@R: c(
     person("Molly", "He", role = "ctb"),
     person("Carolyn", "Zhang", role = "ctb"),
     person("Tina", "Cho", role = "ctb"),
+    person("Lluís", "Revilla Sancho", , "lluis.revilla_sancho@roche.com", role = "cre",
+      comment = c(ORCID = "0000-0001-9747-2570")),
     person("F. Hoffmann-La Roche AG", role = c("cph", "fnd"))
   )
 Description: Community efforts to collect 'teal' modules for TLGs defined
@@ -21,7 +23,7 @@ URL: https://insightsengineering.github.io/teal.osprey/,
     https://github.com/insightsengineering/teal.osprey/
 BugReports: https://github.com/insightsengineering/teal.osprey/issues
 Depends:
-    osprey (>= 0.1.18),
+    osprey (>= 0.1.19),
     R (>= 3.6),
     shiny (>= 1.8.1),
     teal (>= 1.1.0),
@@ -54,15 +56,15 @@ VignetteBuilder:
 Remotes:
     insightsengineering/osprey@*release
 Config/Needs/verdepcheck: insightsengineering/osprey, rstudio/shiny,
-    insightsengineering/teal, insightsengineering/teal.picks,
-    insightsengineering/teal.slice, insightsengineering/teal.transform,
-    mllg/checkmate, tidyverse/dplyr, insightsengineering/formatters,
+    pharmaverse/teal, pharmaverse/teal.picks,
+    pharmaverse/teal.slice, pharmaverse/teal.transform,
+    mllg/checkmate, tidyverse/dplyr, pharmaverse/formatters,
     tidyverse/ggplot2, r-lib/lifecycle, daroczig/logger,
-    rstudio/shinyvalidate, insightsengineering/teal.code,
-    insightsengineering/teal.logger, insightsengineering/teal.reporter,
-    insightsengineering/teal.widgets, insightsengineering/tern,
+    rstudio/shinyvalidate, pharmaverse/teal.code,
+    pharmaverse/teal.logger, pharmaverse/teal.reporter,
+    pharmaverse/teal.widgets, pharmaverse/tern,
     tidyverse/tidyr, yihui/knitr, insightsengineering/nestcolor,
-    rstudio/rmarkdown, rstudio/shinytest2, insightsengineering/teal.data,
+    rstudio/rmarkdown, rstudio/shinytest2, pharmaverse/teal.data,
     r-lib/testthat, r-lib/withr
 Config/Needs/website: insightsengineering/nesttemplate
 Config/roxygen2/version: 8.1.1
