@@ -132,4 +132,22 @@ describe("tm_g_ae_sub module creation", {
       }
     )
   })
+
+  it("produces a valid ui", {
+    mod <- suppressWarnings(tm_g_ae_sub(
+      label = "subgroups Plot",
+      dataname = "ADAE",
+      arm_var = variables(
+        choices = c("ACTARM", "ACTARMCD"),
+        selected = "ACTARMCD"
+      ),
+      group_var = variables(
+        choices = c("SEX", "REGION1", "RACE"),
+        selected = c("SEX", "REGION1", "RACE"),
+        multiple = TRUE
+      )
+    ), classes = "picks_delayed")
+    ui <- do.call(mod$ui, c(list(id = "test"), mod$ui_args))
+    expect_s3_class(ui, "shiny.tag.list")
+  })
 })

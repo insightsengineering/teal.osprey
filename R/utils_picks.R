@@ -18,45 +18,6 @@
   }
 }
 
-
-#' Create a reactive that sets plot dimensions on a `teal_card`
-#'
-#' This is a convenience function that creates a reactive expression that
-#' automatically sets the `dev.width` and `dev.height` attributes on the last
-#' chunk outputs of a `teal_card` based on plot dimensions from a plot widget.
-#'
-#' @return A reactive expression that returns the `teal_card` with updated dimensions
-#'
-#' Collect unique datanames from a list of picks objects (internal).
-#'
-#' @param pick_slots (`list`) named list of `picks` objects (NULL entries ignored).
-#'
-#' @keywords internal
-#'
-.picks_all_datanames <- function(pick_slots) {
-  pick_slots <- pick_slots[!vapply(pick_slots, is.null, logical(1))]
-  if (length(pick_slots) == 0L) {
-    return(character())
-  }
-  all_datanames <- unique(
-    unlist(
-      lapply(
-        pick_slots,
-        function(p) {
-          ch <- p$datasets$choices
-          if (checkmate::test_character(ch, min.len = 1L)) {
-            return(unique(as.character(ch)))
-          }
-          sel <- p$datasets$selected
-          unique(as.character(unlist(sel, recursive = FALSE, use.names = FALSE)))
-        }
-      ),
-      use.names = FALSE
-    )
-  )
-  all_datanames[nzchar(all_datanames) & !is.na(all_datanames)]
-}
-
 #' Return selected variable from picks or empty character if picks does not exist
 #' @param (`character()`) name name of the picks
 #' @param selectors reactive server coming from (`teal.picks::merge_srv`)

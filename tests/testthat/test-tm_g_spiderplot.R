@@ -194,6 +194,15 @@ describe("tm_g_spiderplot module creation", {
     expect_s3_class(mod, "teal_module")
   })
 
+  it("produces a valid ui", {
+    mod <- suppressWarnings(
+      tm_g_spiderplot(label = "Spider", dataname = "ADRS"),
+      classes = "picks_delayed"
+    )
+    ui <- do.call(mod$ui, c(list(id = "test"), mod$ui_args))
+    expect_s3_class(ui, "shiny.tag.list")
+  })
+
   it("creates a teal module using picks (.pick method)", {
     mod <- suppressWarnings(
       tm_g_spiderplot(

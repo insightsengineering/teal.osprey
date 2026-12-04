@@ -22,6 +22,12 @@ describe("tm_g_events_term_id module creation", {
     expect_equal(mod$datanames, c("ADAE", "ADSL"))
   })
 
+  it("produces a valid ui", {
+    mod <- tm_g_events_term_id(label = "Events", dataname = "ADAE", parentname = "ADSL")
+    ui <- do.call(mod$ui, c(list(id = "test"), mod$ui_args))
+    expect_s3_class(ui, "shiny.tag.list")
+  })
+
   it("using picks", {
     mod <- suppressWarnings(tm_g_events_term_id(
       label = "Common AE",
