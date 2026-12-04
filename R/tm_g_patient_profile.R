@@ -482,7 +482,6 @@ srv_g_patient_profile <- function(id,
     )
 
     selectors <- teal.picks::picks_srv(
-      id = ns("server_selectors"),
       picks = picks_list,
       data = data
     )
