@@ -8,8 +8,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <title>Changelog • teal.osprey</title>
 <script src="../deps/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<link href="../deps/bootstrap-5.3.1/bootstrap.min.css" rel="stylesheet">
-<script src="../deps/bootstrap-5.3.1/bootstrap.bundle.min.js"></script><link href="../deps/font-awesome-6.5.2/css/all.min.css" rel="stylesheet">
+<link href="../deps/bootstrap-5.3.8/bootstrap.min.css" rel="stylesheet">
+<script src="../deps/bootstrap-5.3.8/bootstrap.bundle.min.js"></script><link href="../deps/font-awesome-6.5.2/css/all.min.css" rel="stylesheet">
 <link href="../deps/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet">
 <script src="../deps/headroom-0.11.0/headroom.min.js"></script><script src="../deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="../deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="../deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="../deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="../deps/search-1.0.0/fuse.min.js"></script><script src="../deps/search-1.0.0/mark.min.js"></script><!-- pkgdown --><script src="../pkgdown.js"></script><meta property="og:title" content="Changelog">
 <link rel="stylesheet" href="../consent.css">
@@ -23,7 +23,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">teal.osprey</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.4.0</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.5.2</small>
 
     <div style="width: 140px; margin-left: 0.5rem;"> <small class="nav-text text-muted me-auto">part of</small> <img src="https://github.com/insightsengineering/hex-stickers/blob/main/PNG/nest.png?raw=true" alt="NEST" style="height: 30px;"><a href="https://pharmaverse.org/" class="external-link"><img src="https://github.com/insightsengineering/hex-stickers/blob/main/PNG/pharmaverse.png?raw=true" alt="pharmaverse" style="height: 28px;"></a> </div>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -33,6 +33,12 @@
     <div id="navbar" class="collapse navbar-collapse ms-3">
       <ul class="navbar-nav me-auto">
 <li class="nav-item"><a class="nav-link" href="../reference/index.html">Reference</a></li>
+<li class="nav-item dropdown">
+  <button class="nav-link dropdown-toggle" type="button" id="dropdown-articles" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true">Articles</button>
+  <ul class="dropdown-menu" aria-labelledby="dropdown-articles">
+<li><a class="dropdown-item" href="../articles/decorate-module-output.html">Decorate Module Output</a></li>
+  </ul>
+</li>
 <li class="active nav-item"><a class="nav-link" href="../news/index.html">Changelog</a></li>
 <li class="nav-item dropdown">
   <button class="nav-link dropdown-toggle" type="button" id="dropdown-reports" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true">Reports</button>
@@ -48,6 +54,7 @@
     <a class="dropdown-item" data-toggle="tooltip" title="" href="https://insightsengineering.github.io/teal.osprey/release-candidate">release-candidate</a>
 <a class="dropdown-item" data-toggle="tooltip" title="" href="https://insightsengineering.github.io/teal.osprey/main">main</a>
 <a class="dropdown-item" data-toggle="tooltip" title="" href="https://insightsengineering.github.io/teal.osprey/latest-tag">latest-tag</a>
+<a class="dropdown-item" data-toggle="tooltip" title="" href="https://insightsengineering.github.io/teal.osprey/v0.5.2-rc1">v0.5.2-rc1</a>
 <a class="dropdown-item" data-toggle="tooltip" title="" href="https://insightsengineering.github.io/teal.osprey/v0.5.1">v0.5.1</a>
 <a class="dropdown-item" data-toggle="tooltip" title="" href="https://insightsengineering.github.io/teal.osprey/v0.5.0">v0.5.0</a>
 <a class="dropdown-item" data-toggle="tooltip" title="" href="https://insightsengineering.github.io/teal.osprey/v0.5.0rc">v0.5.0rc</a>
@@ -76,9 +83,60 @@
   <main id="main" class="col-md-9"><div class="page-header">
 
       <h1>Changelog</h1>
-      <small>Source: <a href="https://github.com/insightsengineering/teal.osprey/blob/v0.4.0-rc3/NEWS.md" class="external-link"><code>NEWS.md</code></a></small>
+      <small>Source: <a href="https://github.com/insightsengineering/teal.osprey/blob/v0.5.2-rc1/NEWS.md" class="external-link"><code>NEWS.md</code></a></small>
     </div>
 
+    <div class="section level2">
+<h2 class="pkg-version" data-toc-text="0.5.2" id="tealosprey-052">teal.osprey 0.5.2<a class="anchor" aria-label="anchor" href="#tealosprey-052"></a>
+</h2>
+<div class="section level4">
+<h4 id="miscellaneous-0-5-2">Miscellaneous<a class="anchor" aria-label="anchor" href="#miscellaneous-0-5-2"></a>
+</h4>
+<ul>
+<li>Remove unused utils functions.</li>
+<li>Improve test coverage up to more 90% that R code. <a href="https://github.com/insightsengineering/teal.osprey/issues/371" class="external-link">#371</a>
+</li>
+</ul>
+</div>
+<div class="section level4">
+<h4 id="bug-fixes-0-5-2">Bug fixes<a class="anchor" aria-label="anchor" href="#bug-fixes-0-5-2"></a>
+</h4>
+<ul>
+<li>Removed a redundant plot expression in <code><a href="../reference/tm_g_patient_profile.html">tm_g_patient_profile()</a></code> that caused dependency parsing to fail under coverage instrumentation. <a href="https://github.com/insightsengineering/teal.osprey/issues/371" class="external-link">#371</a>
+</li>
+<li>Removed setting id of teal.pics::picks_srv as picks ui components were non visible due to non matching ids. <a href="https://github.com/insightsengineering/teal.osprey/issues/372" class="external-link">#372</a>
+</li>
+</ul>
+</div>
+</div>
+    <div class="section level2">
+<h2 class="pkg-version" data-toc-text="0.5.1" id="tealosprey-051">teal.osprey 0.5.1<a class="anchor" aria-label="anchor" href="#tealosprey-051"></a>
+</h2>
+<div class="section level4">
+<h4 id="miscellaneous-0-5-1">Miscellaneous<a class="anchor" aria-label="anchor" href="#miscellaneous-0-5-1"></a>
+</h4>
+<ul>
+<li>We’re adding the <code>@*release</code> selector to Remotes because <code>osprey</code> is not available on CRAN. This gives teal.gallery an explicit GitHub reference for installing the released version of <code>osprey</code> (<a href="https://github.com/insightsengineering/teal.osprey/issues/360" class="external-link">#360</a>).</li>
+</ul>
+</div>
+</div>
+    <div class="section level2">
+<h2 class="pkg-version" data-toc-text="0.5.0" id="tealosprey-050">teal.osprey 0.5.0<a class="anchor" aria-label="anchor" href="#tealosprey-050"></a>
+</h2>
+<div class="section level4">
+<h4 id="enhancements-0-5-0">Enhancements<a class="anchor" aria-label="anchor" href="#enhancements-0-5-0"></a>
+</h4>
+<ul>
+<li>All <code>tm_g_*</code> modules accept <code>transformators</code> (input data transforms in the filter sidebar) and <code>decorators</code> (plot output transforms in the encoding panel).</li>
+<li>Migrated modules from <code>teal.transform</code> to <code>teal.picks</code>. <a href="https://github.com/insightsengineering/teal.osprey/issues/348" class="external-link">#348</a>, <a href="https://github.com/insightsengineering/teal.osprey/issues/356" class="external-link">#356</a>, <a href="https://github.com/insightsengineering/teal.osprey/issues/351" class="external-link">#351</a>
+</li>
+<li>Added shinytest2 tests. <a href="https://github.com/insightsengineering/teal.osprey/issues/348" class="external-link">#348</a>
+</li>
+<li>Added unit tests for all modules. <a href="https://github.com/insightsengineering/teal.osprey/issues/350" class="external-link">#350</a>
+</li>
+</ul>
+</div>
+</div>
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="0.4.0" id="tealosprey-040">teal.osprey 0.4.0<a class="anchor" aria-label="anchor" href="#tealosprey-040"></a>
 </h2>
@@ -157,7 +215,7 @@
 <li>Removed <code>scda</code> package dependency from examples.</li>
 <li>Fixed crash in <code>tm_g_heat_bygrade</code> when not plotting <code>Conmed</code>.</li>
 <li>Added validation to <code>tm_g_spiderplot.R</code> that checks if there are duplicates in X and Y facet variables.</li>
-<li>Improved input validation and used the <code><a href="https://insightsengineering.github.io/teal/latest-tag/reference/validate_inputs.html" class="external-link">teal::validate_inputs</a></code> mechanism to send validation messages to the output panel.</li>
+<li>Improved input validation and used the <code><a href="https://rdrr.io/pkg/teal/man/validate_inputs.html" class="external-link">teal::validate_inputs</a></code> mechanism to send validation messages to the output panel.</li>
 <li>Removed <code>purrr</code> from dependencies.</li>
 <li>Added argument checks to <code>tm_g_patient_profile</code>.</li>
 </ul>
@@ -236,7 +294,7 @@
 </h4>
 <ul>
 <li>Rewrote module to use <code>moduleServer</code> and updated calls to <code>teal.devel</code> modules which have also been written to use <code>moduleServer</code>.</li>
-<li>Replaced calls to <code>teal::root_modules</code> with <code><a href="https://insightsengineering.github.io/teal/latest-tag/reference/teal_modules.html" class="external-link">teal::modules</a></code> following deprecation of <code>teal::root_modules</code>.</li>
+<li>Replaced calls to <code>teal::root_modules</code> with <code><a href="https://rdrr.io/pkg/teal/man/teal_modules.html" class="external-link">teal::modules</a></code> following deprecation of <code>teal::root_modules</code>.</li>
 <li>Adjusted package imports to take into account changes to the <code>teal</code> framework.</li>
 <li>Functions from imported packages are now fully specified.</li>
 </ul>
@@ -393,7 +451,7 @@
 <ul>
 <li>All graph modules now accept a <code>plot_width</code> argument which specifies the plot width and renders a slider to adjust the width interactively in the module.</li>
 <li>Replaced <code>plot_with_height</code> with <code>plot_with_settings</code> module throughout package.</li>
-<li>Show R Code now produces code generating only the datasets needed for the current module, not all datasets included in the data argument of <code><a href="https://insightsengineering.github.io/teal/latest-tag/reference/init.html" class="external-link">teal::init</a></code>.</li>
+<li>Show R Code now produces code generating only the datasets needed for the current module, not all datasets included in the data argument of <code><a href="https://rdrr.io/pkg/teal/man/init.html" class="external-link">teal::init</a></code>.</li>
 <li>Evaluate chunks with <code>chunks_safe_eval</code> rather than <code>chunks_eval</code>.</li>
 </ul>
 </div>

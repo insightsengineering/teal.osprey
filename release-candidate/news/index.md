@@ -1,5 +1,48 @@
 # Changelog
 
+## teal.osprey 0.5.2
+
+#### Miscellaneous
+
+- Remove unused utils functions.
+- Improve test coverage up to more 90% that R code.
+  [\#371](https://github.com/insightsengineering/teal.osprey/issues/371)
+
+#### Bug fixes
+
+- Removed a redundant plot expression in
+  [`tm_g_patient_profile()`](https://insightsengineering.github.io/teal.osprey/reference/tm_g_patient_profile.md)
+  that caused dependency parsing to fail under coverage instrumentation.
+  [\#371](https://github.com/insightsengineering/teal.osprey/issues/371)
+- Removed setting id of teal.pics::picks_srv as picks ui components were
+  non visible due to non matching ids.
+  [\#372](https://github.com/insightsengineering/teal.osprey/issues/372)
+
+## teal.osprey 0.5.1
+
+#### Miscellaneous
+
+- We’re adding the `@*release` selector to Remotes because `osprey` is
+  not available on CRAN. This gives teal.gallery an explicit GitHub
+  reference for installing the released version of `osprey`
+  ([\#360](https://github.com/insightsengineering/teal.osprey/issues/360)).
+
+## teal.osprey 0.5.0
+
+#### Enhancements
+
+- All `tm_g_*` modules accept `transformators` (input data transforms in
+  the filter sidebar) and `decorators` (plot output transforms in the
+  encoding panel).
+- Migrated modules from `teal.transform` to `teal.picks`.
+  [\#348](https://github.com/insightsengineering/teal.osprey/issues/348),
+  [\#356](https://github.com/insightsengineering/teal.osprey/issues/356),
+  [\#351](https://github.com/insightsengineering/teal.osprey/issues/351)
+- Added shinytest2 tests.
+  [\#348](https://github.com/insightsengineering/teal.osprey/issues/348)
+- Added unit tests for all modules.
+  [\#350](https://github.com/insightsengineering/teal.osprey/issues/350)
+
 ## teal.osprey 0.4.0
 
 #### Enhancements
@@ -55,7 +98,7 @@
 - Added validation to `tm_g_spiderplot.R` that checks if there are
   duplicates in X and Y facet variables.
 - Improved input validation and used the
-  [`teal::validate_inputs`](https://insightsengineering.github.io/teal/latest-tag/reference/validate_inputs.html)
+  [`teal::validate_inputs`](https://rdrr.io/pkg/teal/man/validate_inputs.html)
   mechanism to send validation messages to the output panel.
 - Removed `purrr` from dependencies.
 - Added argument checks to `tm_g_patient_profile`.
@@ -117,7 +160,7 @@
 - Rewrote module to use `moduleServer` and updated calls to `teal.devel`
   modules which have also been written to use `moduleServer`.
 - Replaced calls to `teal::root_modules` with
-  [`teal::modules`](https://insightsengineering.github.io/teal/latest-tag/reference/teal_modules.html)
+  [`teal::modules`](https://rdrr.io/pkg/teal/man/teal_modules.html)
   following deprecation of `teal::root_modules`.
 - Adjusted package imports to take into account changes to the `teal`
   framework.
@@ -252,7 +295,7 @@
   throughout package.
 - Show R Code now produces code generating only the datasets needed for
   the current module, not all datasets included in the data argument of
-  [`teal::init`](https://insightsengineering.github.io/teal/latest-tag/reference/init.html).
+  [`teal::init`](https://rdrr.io/pkg/teal/man/init.html).
 - Evaluate chunks with `chunks_safe_eval` rather than `chunks_eval`.
 
 ## teal.osprey 0.1.5
