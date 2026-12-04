@@ -23,7 +23,7 @@ URL: https://insightsengineering.github.io/teal.osprey/,
     https://github.com/insightsengineering/teal.osprey/
 BugReports: https://github.com/insightsengineering/teal.osprey/issues
 Depends:
-    osprey (>= 0.1.19),
+    osprey (>= 0.1.18),
     R (>= 3.6),
     shiny (>= 1.8.1),
     teal (>= 1.1.0),
