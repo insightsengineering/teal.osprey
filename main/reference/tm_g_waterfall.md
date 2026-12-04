@@ -47,29 +47,29 @@ tm_g_waterfall(
   (`character(1)`)\
   analysis data used for several variables in the teal module, needs to
   be available in the list passed to the `data` argument of
-  [`teal::init()`](https://insightsengineering.github.io/teal/latest-tag/reference/init.html).
-  The default is `"ADSL"`
+  [`teal::init()`](https://rdrr.io/pkg/teal/man/init.html). The default
+  is `"ADSL"`
 
 - dataname_tr:
 
   (`character(1)`) tumor burden analysis data used in teal module to
   plot as bar height, needs to be available in the list passed to the
   `data` argument of
-  [`teal::init()`](https://insightsengineering.github.io/teal/latest-tag/reference/init.html)
+  [`teal::init()`](https://rdrr.io/pkg/teal/man/init.html)
 
 - dataname_rs:
 
   (`character(1)`) response analysis data used in teal module to label
   response parameters, needs to be available in the list passed to the
   `data` argument of
-  [`teal::init()`](https://insightsengineering.github.io/teal/latest-tag/reference/init.html)
+  [`teal::init()`](https://rdrr.io/pkg/teal/man/init.html)
 
 - bar_paramcd:
 
   Either a
-  ([`teal.picks::values()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html))
+  ([`teal.picks::values()`](https://rdrr.io/pkg/teal.picks/man/picks.html))
   object or a
-  ([`teal.transform::choices_selected()`](https://insightsengineering.github.io/teal.transform/latest-tag/reference/choices_selected.html))
+  ([`teal.transform::choices_selected()`](https://rdrr.io/pkg/teal.transform/man/choices_selected.html))
   object. `choices_selected()` is being deprecated as an argument type
   and will be removed in the future. Parameter in tumor burden data that
   will be plotted as bar height.
@@ -77,9 +77,9 @@ tm_g_waterfall(
 - bar_var:
 
   Either a
-  ([`teal.picks::variables()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html))
+  ([`teal.picks::variables()`](https://rdrr.io/pkg/teal.picks/man/picks.html))
   object or a
-  ([`teal.transform::choices_selected()`](https://insightsengineering.github.io/teal.transform/latest-tag/reference/choices_selected.html))
+  ([`teal.transform::choices_selected()`](https://rdrr.io/pkg/teal.transform/man/choices_selected.html))
   object. `choices_selected()` is being deprecated as an argument type
   and will be removed in the future. Numeric variable from dataset to
   plot the bar height, e.g., `PCHG`.
@@ -87,9 +87,9 @@ tm_g_waterfall(
 - bar_color_var:
 
   Either a
-  ([`teal.picks::variables()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html))
+  ([`teal.picks::variables()`](https://rdrr.io/pkg/teal.picks/man/picks.html))
   object or a
-  ([`teal.transform::choices_selected()`](https://insightsengineering.github.io/teal.transform/latest-tag/reference/choices_selected.html))
+  ([`teal.transform::choices_selected()`](https://rdrr.io/pkg/teal.transform/man/choices_selected.html))
   object. `choices_selected()` is being deprecated as an argument type
   and will be removed in the future. Color by variable (subject level).
   Defaults to no selection.
@@ -105,9 +105,9 @@ tm_g_waterfall(
 - sort_var:
 
   Either a
-  ([`teal.picks::variables()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html))
+  ([`teal.picks::variables()`](https://rdrr.io/pkg/teal.picks/man/picks.html))
   object or a
-  ([`teal.transform::choices_selected()`](https://insightsengineering.github.io/teal.transform/latest-tag/reference/choices_selected.html))
+  ([`teal.transform::choices_selected()`](https://rdrr.io/pkg/teal.transform/man/choices_selected.html))
   object. `choices_selected()` is being deprecated as an argument type
   and will be removed in the future. Sort by variable (subject level).
   Defaults to no selection.
@@ -115,18 +115,18 @@ tm_g_waterfall(
 - add_label_var_sl:
 
   Either a
-  ([`teal.picks::variables()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html))
+  ([`teal.picks::variables()`](https://rdrr.io/pkg/teal.picks/man/picks.html))
   object or a
-  ([`teal.transform::choices_selected()`](https://insightsengineering.github.io/teal.transform/latest-tag/reference/choices_selected.html))
+  ([`teal.transform::choices_selected()`](https://rdrr.io/pkg/teal.transform/man/choices_selected.html))
   object. `choices_selected()` is being deprecated as an argument type
   and will be removed in the future. Add label to bars (subject level).
 
 - add_label_paramcd_rs:
 
   Either a
-  ([`teal.picks::values()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html))
+  ([`teal.picks::values()`](https://rdrr.io/pkg/teal.picks/man/picks.html))
   object or a
-  ([`teal.transform::choices_selected()`](https://insightsengineering.github.io/teal.transform/latest-tag/reference/choices_selected.html))
+  ([`teal.transform::choices_selected()`](https://rdrr.io/pkg/teal.transform/man/choices_selected.html))
   object. `choices_selected()` is being deprecated as an argument type
   and will be removed in the future. Add label to bars (response
   dataset). At least one of `add_label_var_sl` and
@@ -135,9 +135,9 @@ tm_g_waterfall(
 - anno_txt_var_sl:
 
   Either a
-  ([`teal.picks::variables()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html))
+  ([`teal.picks::variables()`](https://rdrr.io/pkg/teal.picks/man/picks.html))
   object or a
-  ([`teal.transform::choices_selected()`](https://insightsengineering.github.io/teal.transform/latest-tag/reference/choices_selected.html))
+  ([`teal.transform::choices_selected()`](https://rdrr.io/pkg/teal.transform/man/choices_selected.html))
   object. `choices_selected()` is being deprecated as an argument type
   and will be removed in the future. Subject level variables to be
   displayed in the annotation table, default is no selection.
@@ -145,9 +145,9 @@ tm_g_waterfall(
 - anno_txt_paramcd_rs:
 
   Either a
-  ([`teal.picks::values()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html))
+  ([`teal.picks::values()`](https://rdrr.io/pkg/teal.picks/man/picks.html))
   object or a
-  ([`teal.transform::choices_selected()`](https://insightsengineering.github.io/teal.transform/latest-tag/reference/choices_selected.html))
+  ([`teal.transform::choices_selected()`](https://rdrr.io/pkg/teal.transform/man/choices_selected.html))
   object. `choices_selected()` is being deprecated as an argument type
   and will be removed in the future. Analysis dataset variables to be
   displayed in the annotation table, default is no selection.
@@ -155,9 +155,9 @@ tm_g_waterfall(
 - facet_var:
 
   Either a
-  ([`teal.picks::variables()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html))
+  ([`teal.picks::variables()`](https://rdrr.io/pkg/teal.picks/man/picks.html))
   object or a
-  ([`teal.transform::choices_selected()`](https://insightsengineering.github.io/teal.transform/latest-tag/reference/choices_selected.html))
+  ([`teal.transform::choices_selected()`](https://rdrr.io/pkg/teal.transform/man/choices_selected.html))
   object. `choices_selected()` is being deprecated as an argument type
   and will be removed in the future. Facet by variable (subject level).
   Defaults to no selection.
@@ -208,7 +208,7 @@ tm_g_waterfall(
 
   (`list` of `teal_transform_module`) that will be applied to transform
   module's data input. To learn more check
-  [`vignette("transform-input-data", package = "teal")`](https://insightsengineering.github.io/teal/latest-tag/articles/transform-input-data.html).
+  [`vignette("transform-input-data", package = "teal")`](https://cran.rstudio.com/web/packages/teal/vignettes/transform-input-data.html).
 
 - decorators:
 
@@ -217,8 +217,7 @@ tm_g_waterfall(
 
 ## Value
 
-the
-[`teal::module()`](https://insightsengineering.github.io/teal/latest-tag/reference/teal_modules.html)
+the [`teal::module()`](https://rdrr.io/pkg/teal/man/teal_modules.html)
 object.
 
 ## Decorating Module
@@ -244,9 +243,9 @@ For additional details and examples of decorators, refer to the vignette
 [`vignette("decorate-module-output", package = "teal.modules.general")`](https://insightsengineering.github.io/teal.modules.general/latest-tag/articles/decorate-module-output.html).
 
 To learn more please refer to the vignette
-[`vignette("transform-module-output", package = "teal")`](https://insightsengineering.github.io/teal/latest-tag/articles/transform-module-output.html)
+[`vignette("transform-module-output", package = "teal")`](https://cran.rstudio.com/web/packages/teal/vignettes/transform-module-output.html)
 or the
-[`teal::teal_transform_module()`](https://insightsengineering.github.io/teal/latest-tag/reference/teal_transform_module.html)
+[`teal::teal_transform_module()`](https://rdrr.io/pkg/teal/man/teal_transform_module.html)
 documentation.
 
 ## Reporting
@@ -259,7 +258,7 @@ framework.
 
 For more information on reporting in `teal`, see the vignettes:
 
-- [`vignette("reportable-shiny-application", package = "teal.reporter")`](https://insightsengineering.github.io/teal.reporter/latest-tag/articles/reportable-shiny-application.html)
+- [`vignette("reportable-shiny-application", package = "teal.reporter")`](https://cran.rstudio.com/web/packages/teal.reporter/vignettes/reportable-shiny-application.html)
 
 - `vignette("adding-support-for-reporting-to-custom-modules", package = "teal")`
 

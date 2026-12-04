@@ -43,78 +43,77 @@ tm_g_patient_profile(
 - patient_id:
 
   Either a
-  [`teal.picks::variables()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html)
+  [`teal.picks::variables()`](https://rdrr.io/pkg/teal.picks/man/picks.html)
   object, a full
-  [`teal.picks::picks()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html)
+  [`teal.picks::picks()`](https://rdrr.io/pkg/teal.picks/man/picks.html)
   object, or a
-  [`variables()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html)
-  object. `choices_selected()` is being deprecated as an argument type
-  and will be removed in the future. Describing the unique subject ID
-  selection.
+  [`variables()`](https://rdrr.io/pkg/teal.picks/man/picks.html) object.
+  `choices_selected()` is being deprecated as an argument type and will
+  be removed in the future. Describing the unique subject ID selection.
 
 - sl_dataname:
 
   (`character`) subject level dataset name, needs to be available in the
   list passed to the `data` argument of
-  [`teal::init()`](https://insightsengineering.github.io/teal/latest-tag/reference/init.html)
+  [`teal::init()`](https://rdrr.io/pkg/teal/man/init.html)
 
 - ex_dataname, ae_dataname, rs_dataname, cm_dataname, lb_dataname:
 
   (`character(1)`) names of exposure, adverse events, response,
   concomitant medications, and labs datasets, respectively; must be
   available in the list passed to the `data` argument of
-  [`teal::init()`](https://insightsengineering.github.io/teal/latest-tag/reference/init.html)\
+  [`teal::init()`](https://rdrr.io/pkg/teal/man/init.html)\
   set to NA (default) to omit from analysis
 
 - sl_start_date:
 
   Either a
-  [`teal.picks::variables()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html)
+  [`teal.picks::variables()`](https://rdrr.io/pkg/teal.picks/man/picks.html)
   object, a full
-  [`teal.picks::picks()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html)
+  [`teal.picks::picks()`](https://rdrr.io/pkg/teal.picks/man/picks.html)
   object, or a
-  [`variables()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html)
-  object. `choices_selected()` is being deprecated as an argument type
-  and will be removed in the future. For the study start date variable,
-  usually set to treatment start date or randomization date.
+  [`variables()`](https://rdrr.io/pkg/teal.picks/man/picks.html) object.
+  `choices_selected()` is being deprecated as an argument type and will
+  be removed in the future. For the study start date variable, usually
+  set to treatment start date or randomization date.
 
 - ex_var:
 
   Either a
-  [`teal.picks::variables()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html)
+  [`teal.picks::variables()`](https://rdrr.io/pkg/teal.picks/man/picks.html)
   object, a full
-  [`teal.picks::picks()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html)
+  [`teal.picks::picks()`](https://rdrr.io/pkg/teal.picks/man/picks.html)
   object, or a
-  [`variables()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html)
-  object. `choices_selected()` is being deprecated as an argument type
-  and will be removed in the future. For the exposure variable to plot
-  as each line. Leave unspecified or set to `NULL` if exposure data is
-  not available.
+  [`variables()`](https://rdrr.io/pkg/teal.picks/man/picks.html) object.
+  `choices_selected()` is being deprecated as an argument type and will
+  be removed in the future. For the exposure variable to plot as each
+  line. Leave unspecified or set to `NULL` if exposure data is not
+  available.
 
 - ae_var:
 
   Either a
-  [`teal.picks::variables()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html)
+  [`teal.picks::variables()`](https://rdrr.io/pkg/teal.picks/man/picks.html)
   object, a full
-  [`teal.picks::picks()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html)
+  [`teal.picks::picks()`](https://rdrr.io/pkg/teal.picks/man/picks.html)
   object, or a
-  [`variables()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html)
-  object. `choices_selected()` is being deprecated as an argument type
-  and will be removed in the future. For the adverse event variable to
-  plot as each line. Leave unspecified or set to `NULL` if adverse
-  events data is not available.
+  [`variables()`](https://rdrr.io/pkg/teal.picks/man/picks.html) object.
+  `choices_selected()` is being deprecated as an argument type and will
+  be removed in the future. For the adverse event variable to plot as
+  each line. Leave unspecified or set to `NULL` if adverse events data
+  is not available.
 
 - ae_line_col_var:
 
   Either a
-  [`teal.picks::variables()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html)
+  [`teal.picks::variables()`](https://rdrr.io/pkg/teal.picks/man/picks.html)
   object, a full
-  [`teal.picks::picks()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html)
+  [`teal.picks::picks()`](https://rdrr.io/pkg/teal.picks/man/picks.html)
   object, or a
-  [`variables()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html)
-  object. `choices_selected()` is being deprecated as an argument type
-  and will be removed in the future. For coloring `AE` lines. Leave
-  unspecified or set to `NULL` if adverse events data is not available.
+  [`variables()`](https://rdrr.io/pkg/teal.picks/man/picks.html) object.
+  `choices_selected()` is being deprecated as an argument type and will
+  be removed in the future. For coloring `AE` lines. Leave unspecified
+  or set to `NULL` if adverse events data is not available.
 
 - ae_line_col_opt:
 
@@ -127,41 +126,40 @@ tm_g_patient_profile(
 - rs_var:
 
   Either a
-  [`teal.picks::variables()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html)
+  [`teal.picks::variables()`](https://rdrr.io/pkg/teal.picks/man/picks.html)
   object, a full
-  [`teal.picks::picks()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html)
+  [`teal.picks::picks()`](https://rdrr.io/pkg/teal.picks/man/picks.html)
   object, or a
-  [`variables()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html)
-  object. `choices_selected()` is being deprecated as an argument type
-  and will be removed in the future. For the response variable to plot
-  as each line. Leave unspecified or set to `NULL` if response data is
-  not available.
+  [`variables()`](https://rdrr.io/pkg/teal.picks/man/picks.html) object.
+  `choices_selected()` is being deprecated as an argument type and will
+  be removed in the future. For the response variable to plot as each
+  line. Leave unspecified or set to `NULL` if response data is not
+  available.
 
 - cm_var:
 
   Either a
-  [`teal.picks::variables()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html)
+  [`teal.picks::variables()`](https://rdrr.io/pkg/teal.picks/man/picks.html)
   object, a full
-  [`teal.picks::picks()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html)
+  [`teal.picks::picks()`](https://rdrr.io/pkg/teal.picks/man/picks.html)
   object, or a
-  [`variables()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html)
-  object. `choices_selected()` is being deprecated as an argument type
-  and will be removed in the future. For the concomitant medication
-  variable to plot as each line. Leave unspecified or set to `NULL` if
-  concomitant medications data is not available.
+  [`variables()`](https://rdrr.io/pkg/teal.picks/man/picks.html) object.
+  `choices_selected()` is being deprecated as an argument type and will
+  be removed in the future. For the concomitant medication variable to
+  plot as each line. Leave unspecified or set to `NULL` if concomitant
+  medications data is not available.
 
 - lb_var:
 
   Either a
-  [`teal.picks::variables()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html)
+  [`teal.picks::variables()`](https://rdrr.io/pkg/teal.picks/man/picks.html)
   object, a full
-  [`teal.picks::picks()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html)
+  [`teal.picks::picks()`](https://rdrr.io/pkg/teal.picks/man/picks.html)
   object, or a
-  [`variables()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html)
-  object. `choices_selected()` is being deprecated as an argument type
-  and will be removed in the future. For the lab variable to plot as
-  each line. Leave unspecified or set to `NULL` if labs data is not
-  available.
+  [`variables()`](https://rdrr.io/pkg/teal.picks/man/picks.html) object.
+  `choices_selected()` is being deprecated as an argument type and will
+  be removed in the future. For the lab variable to plot as each line.
+  Leave unspecified or set to `NULL` if labs data is not available.
 
 - x_limit:
 
@@ -195,7 +193,7 @@ tm_g_patient_profile(
 
   (`list` of `teal_transform_module`) that will be applied to transform
   module's data input. To learn more check
-  [`vignette("transform-input-data", package = "teal")`](https://insightsengineering.github.io/teal/latest-tag/articles/transform-input-data.html).
+  [`vignette("transform-input-data", package = "teal")`](https://cran.rstudio.com/web/packages/teal/vignettes/transform-input-data.html).
 
 - decorators:
 
@@ -204,8 +202,7 @@ tm_g_patient_profile(
 
 ## Value
 
-the
-[`teal::module()`](https://insightsengineering.github.io/teal/latest-tag/reference/teal_modules.html)
+the [`teal::module()`](https://rdrr.io/pkg/teal/man/teal_modules.html)
 object.
 
 ## Details
@@ -246,9 +243,9 @@ For additional details and examples of decorators, refer to the vignette
 [`vignette("decorate-module-output", package = "teal.modules.general")`](https://insightsengineering.github.io/teal.modules.general/latest-tag/articles/decorate-module-output.html).
 
 To learn more please refer to the vignette
-[`vignette("transform-module-output", package = "teal")`](https://insightsengineering.github.io/teal/latest-tag/articles/transform-module-output.html)
+[`vignette("transform-module-output", package = "teal")`](https://cran.rstudio.com/web/packages/teal/vignettes/transform-module-output.html)
 or the
-[`teal::teal_transform_module()`](https://insightsengineering.github.io/teal/latest-tag/reference/teal_transform_module.html)
+[`teal::teal_transform_module()`](https://rdrr.io/pkg/teal/man/teal_transform_module.html)
 documentation.
 
 ## Reporting
@@ -261,7 +258,7 @@ framework.
 
 For more information on reporting in `teal`, see the vignettes:
 
-- [`vignette("reportable-shiny-application", package = "teal.reporter")`](https://insightsengineering.github.io/teal.reporter/latest-tag/articles/reportable-shiny-application.html)
+- [`vignette("reportable-shiny-application", package = "teal.reporter")`](https://cran.rstudio.com/web/packages/teal.reporter/vignettes/reportable-shiny-application.html)
 
 - `vignette("adding-support-for-reporting-to-custom-modules", package = "teal")`
 

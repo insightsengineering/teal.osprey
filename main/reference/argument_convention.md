@@ -15,22 +15,22 @@ modules that are used repeatedly to express an analysis.
   (`character(1)`)\
   analysis data used in the teal module, needs to be available in the
   list passed to the `data` argument of
-  [`teal::init()`](https://insightsengineering.github.io/teal/latest-tag/reference/init.html).
+  [`teal::init()`](https://rdrr.io/pkg/teal/man/init.html).
 
 - parentname:
 
   (`character(1)`)\
   analysis data used for several variables in the teal module, needs to
   be available in the list passed to the `data` argument of
-  [`teal::init()`](https://insightsengineering.github.io/teal/latest-tag/reference/init.html).
-  The default is `"ADSL"`
+  [`teal::init()`](https://rdrr.io/pkg/teal/man/init.html). The default
+  is `"ADSL"`
 
 - arm_var:
 
   Either a
-  ([`teal.picks::variables()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html))
+  ([`teal.picks::variables()`](https://rdrr.io/pkg/teal.picks/man/picks.html))
   object or a
-  ([`teal.transform::choices_selected()`](https://insightsengineering.github.io/teal.transform/latest-tag/reference/choices_selected.html))
+  ([`teal.transform::choices_selected()`](https://rdrr.io/pkg/teal.transform/man/choices_selected.html))
   object.\
   `choices_selected` is being deprecated as an argument type and will be
   removed in the future. Object with all available choices and the
@@ -40,9 +40,9 @@ modules that are used repeatedly to express an analysis.
 - paramcd:
 
   Either a
-  ([`teal.picks::variables()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html))
+  ([`teal.picks::variables()`](https://rdrr.io/pkg/teal.picks/man/picks.html))
   object or a
-  ([`teal.transform::choices_selected()`](https://insightsengineering.github.io/teal.transform/latest-tag/reference/choices_selected.html))
+  ([`teal.transform::choices_selected()`](https://rdrr.io/pkg/teal.transform/man/choices_selected.html))
   object.\
   `choices_selected` is being deprecated as an argument type and will be
   removed in the future. Variable value designating the studied
@@ -52,7 +52,7 @@ modules that are used repeatedly to express an analysis.
 
   (`numeric(1)` or `numeric(3)`)\
   Defines initial possible range of font-size. `fontsize` is set for
-  [`teal.widgets::optionalSliderInputValMinMax()`](https://insightsengineering.github.io/teal.widgets/latest-tag/reference/optionalSliderInputValMinMax.html)
+  [`teal.widgets::optionalSliderInputValMinMax()`](https://rdrr.io/pkg/teal.widgets/man/optionalSliderInputValMinMax.html)
   which controls font-size in the output plot.
 
 - plot_height:
@@ -70,7 +70,7 @@ modules that are used repeatedly to express an analysis.
   (`list` of `teal_transform_module`) optional, input data transforms
   applied after filtering (UI in the filter sidebar under **Transform
   Data**). See
-  [`vignette("transform-input-data", package = "teal")`](https://insightsengineering.github.io/teal/latest-tag/articles/transform-input-data.html).
+  [`vignette("transform-input-data", package = "teal")`](https://cran.rstudio.com/web/packages/teal/vignettes/transform-input-data.html).
 
 - decorators:
 
@@ -79,8 +79,7 @@ modules that are used repeatedly to express an analysis.
 
 ## Value
 
-the
-[`teal::module()`](https://insightsengineering.github.io/teal/latest-tag/reference/teal_modules.html)
+the [`teal::module()`](https://rdrr.io/pkg/teal/man/teal_modules.html)
 object.
 
 ## Details

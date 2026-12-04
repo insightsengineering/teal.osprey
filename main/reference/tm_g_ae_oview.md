@@ -31,22 +31,22 @@ tm_g_ae_oview(
   (`character(1)`)\
   analysis data used in the teal module, needs to be available in the
   list passed to the `data` argument of
-  [`teal::init()`](https://insightsengineering.github.io/teal/latest-tag/reference/init.html).
+  [`teal::init()`](https://rdrr.io/pkg/teal/man/init.html).
 
 - parentname:
 
   (`character(1)`)\
   analysis data used for several variables in the teal module, needs to
   be available in the list passed to the `data` argument of
-  [`teal::init()`](https://insightsengineering.github.io/teal/latest-tag/reference/init.html).
-  The default is `"ADSL"`
+  [`teal::init()`](https://rdrr.io/pkg/teal/man/init.html). The default
+  is `"ADSL"`
 
 - arm_var:
 
   Either a
-  ([`teal.picks::variables()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html))
+  ([`teal.picks::variables()`](https://rdrr.io/pkg/teal.picks/man/picks.html))
   object or a
-  ([`teal.transform::choices_selected()`](https://insightsengineering.github.io/teal.transform/latest-tag/reference/choices_selected.html))
+  ([`teal.transform::choices_selected()`](https://rdrr.io/pkg/teal.transform/man/choices_selected.html))
   object.\
   `choices_selected` is being deprecated as an argument type and will be
   removed in the future. Object with all available choices and the
@@ -56,9 +56,9 @@ tm_g_ae_oview(
 - flag_var_anl:
 
   Either a
-  ([`teal.picks::variables()`](https://insightsengineering.github.io/teal.picks/latest-tag/reference/picks.html))
+  ([`teal.picks::variables()`](https://rdrr.io/pkg/teal.picks/man/picks.html))
   object or a
-  ([`teal.transform::choices_selected()`](https://insightsengineering.github.io/teal.transform/latest-tag/reference/choices_selected.html))
+  ([`teal.transform::choices_selected()`](https://rdrr.io/pkg/teal.transform/man/choices_selected.html))
   object. `choices_selected()` is being deprecated as an argument type
   and will be removed in the future. Object with variables used to count
   adverse event sub-groups (e.g. Serious events, Related events, etc.)
@@ -67,7 +67,7 @@ tm_g_ae_oview(
 
   (`numeric(1)` or `numeric(3)`)\
   Defines initial possible range of font-size. `fontsize` is set for
-  [`teal.widgets::optionalSliderInputValMinMax()`](https://insightsengineering.github.io/teal.widgets/latest-tag/reference/optionalSliderInputValMinMax.html)
+  [`teal.widgets::optionalSliderInputValMinMax()`](https://rdrr.io/pkg/teal.widgets/man/optionalSliderInputValMinMax.html)
   which controls font-size in the output plot.
 
 - plot_height:
@@ -84,7 +84,7 @@ tm_g_ae_oview(
 
   (`list` of `teal_transform_module`) that will be applied to transform
   module's data input. To learn more check
-  [`vignette("transform-input-data", package = "teal")`](https://insightsengineering.github.io/teal/latest-tag/articles/transform-input-data.html).
+  [`vignette("transform-input-data", package = "teal")`](https://cran.rstudio.com/web/packages/teal/vignettes/transform-input-data.html).
 
 - decorators:
 
@@ -93,8 +93,7 @@ tm_g_ae_oview(
 
 ## Value
 
-the
-[`teal::module()`](https://insightsengineering.github.io/teal/latest-tag/reference/teal_modules.html)
+the [`teal::module()`](https://rdrr.io/pkg/teal/man/teal_modules.html)
 object.
 
 ## Decorating Module
@@ -120,9 +119,9 @@ For additional details and examples of decorators, refer to the vignette
 [`vignette("decorate-module-output", package = "teal.modules.general")`](https://insightsengineering.github.io/teal.modules.general/latest-tag/articles/decorate-module-output.html).
 
 To learn more please refer to the vignette
-[`vignette("transform-module-output", package = "teal")`](https://insightsengineering.github.io/teal/latest-tag/articles/transform-module-output.html)
+[`vignette("transform-module-output", package = "teal")`](https://cran.rstudio.com/web/packages/teal/vignettes/transform-module-output.html)
 or the
-[`teal::teal_transform_module()`](https://insightsengineering.github.io/teal/latest-tag/reference/teal_transform_module.html)
+[`teal::teal_transform_module()`](https://rdrr.io/pkg/teal/man/teal_transform_module.html)
 documentation.
 
 ## Reporting
@@ -135,7 +134,7 @@ framework.
 
 For more information on reporting in `teal`, see the vignettes:
 
-- [`vignette("reportable-shiny-application", package = "teal.reporter")`](https://insightsengineering.github.io/teal.reporter/latest-tag/articles/reportable-shiny-application.html)
+- [`vignette("reportable-shiny-application", package = "teal.reporter")`](https://cran.rstudio.com/web/packages/teal.reporter/vignettes/reportable-shiny-application.html)
 
 - `vignette("adding-support-for-reporting-to-custom-modules", package = "teal")`
 

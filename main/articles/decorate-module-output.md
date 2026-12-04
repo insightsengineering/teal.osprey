@@ -19,9 +19,9 @@ parameters: `transformators` and `decorators`.
 To get a complete understanding refer the following vignettes:
 
 - Transforming the input data in [this
-  vignette](https://insightsengineering.github.io/teal/latest-tag/articles/transform-input-data.html).
+  vignette](https://pharmaverse.github.io/teal/latest-tag/articles/transform-input-data.html).
 - Transforming module output in [this
-  vignette](https://insightsengineering.github.io/teal/latest-tag/articles/transform-module-output.html).
+  vignette](https://pharmaverse.github.io/teal/latest-tag/articles/transform-module-output.html).
 
 ## Outputs that can be decorated
 
