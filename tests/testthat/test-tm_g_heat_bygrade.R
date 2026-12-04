@@ -169,10 +169,7 @@ describe("tm_g_heat_bygrade module creation", {
   })
 
   it("produces a valid ui", {
-    mod <- suppressWarnings(
-      tm_g_heat_bygrade(label = "Heat", sl_dataname = "ADSL", ex_dataname = "ADEX", ae_dataname = "ADAE"),
-      classes = "picks_delayed"
-    )
+    mod <- tm_g_heat_bygrade(label = "Heat", sl_dataname = "ADSL", ex_dataname = "ADEX", ae_dataname = "ADAE")
     ui <- do.call(mod$ui, c(list(id = "test"), mod$ui_args))
     expect_s3_class(ui, "shiny.tag.list")
   })

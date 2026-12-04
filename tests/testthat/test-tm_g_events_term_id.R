@@ -23,10 +23,7 @@ describe("tm_g_events_term_id module creation", {
   })
 
   it("produces a valid ui", {
-    mod <- suppressWarnings(
-      tm_g_events_term_id(label = "Events", dataname = "ADAE", parentname = "ADSL"),
-      classes = "picks_delayed"
-    )
+    mod <- tm_g_events_term_id(label = "Events", dataname = "ADAE", parentname = "ADSL")
     ui <- do.call(mod$ui, c(list(id = "test"), mod$ui_args))
     expect_s3_class(ui, "shiny.tag.list")
   })
