@@ -53,8 +53,6 @@ Suggests:
     withr (>= 3.0.0)
 VignetteBuilder:
     knitr
-Remotes:
-    insightsengineering/osprey@*release
 Config/Needs/verdepcheck: insightsengineering/osprey, rstudio/shiny,
     pharmaverse/teal, pharmaverse/teal.picks,
     pharmaverse/teal.slice, pharmaverse/teal.transform,
