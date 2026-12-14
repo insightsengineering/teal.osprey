@@ -1,12 +1,22 @@
 # Changelog
 
-## teal.osprey 0.5.1.9003
+## teal.osprey 0.5.2
+
+#### Miscellaneous
+
+- Remove unused utils functions.
+- Improve test coverage up to more 90% that R code.
+  [\#371](https://github.com/insightsengineering/teal.osprey/issues/371)
 
 #### Bug fixes
 
 - Removed a redundant plot expression in
   [`tm_g_patient_profile()`](https://insightsengineering.github.io/teal.osprey/reference/tm_g_patient_profile.md)
   that caused dependency parsing to fail under coverage instrumentation.
+  [\#371](https://github.com/insightsengineering/teal.osprey/issues/371)
+- Removed setting id of teal.pics::picks_srv as picks ui components were
+  non visible due to non matching ids.
+  [\#372](https://github.com/insightsengineering/teal.osprey/issues/372)
 
 ## teal.osprey 0.5.1
 
