@@ -1,7 +1,7 @@
 Package: teal.osprey
 Title: 'teal' Modules for TLG Functions in Osprey
-Version: 0.5.2
-Date: 2026-12-04
+Version: 0.5.2.9000
+Date: 2026-12-14
 Authors@R: c(
     person("Nina", "Qi", , "qit3@gene.com", role = "aut"),
     person("Dawid", "Kaledkowski", , "dawid.kaledkowski@roche.com", role = "aut"),
@@ -12,7 +12,7 @@ Authors@R: c(
     person("Carolyn", "Zhang", role = "ctb"),
     person("Tina", "Cho", role = "ctb"),
     person("Lluís", "Revilla Sancho", , "lluis.revilla_sancho@roche.com", role = "cre",
-      comment = c(ORCID = "0000-0001-9747-2570")),
+           comment = c(ORCID = "0000-0001-9747-2570")),
     person("F. Hoffmann-La Roche AG", role = c("cph", "fnd"))
   )
 Description: Community efforts to collect 'teal' modules for TLGs defined
@@ -54,18 +54,16 @@ Suggests:
 VignetteBuilder:
     knitr
 Remotes:
-    insightsengineering/osprey@*release     
+    insightsengineering/osprey@*release
 Config/Needs/verdepcheck: insightsengineering/osprey, rstudio/shiny,
-    pharmaverse/teal, pharmaverse/teal.picks,
-    pharmaverse/teal.slice, pharmaverse/teal.transform,
-    mllg/checkmate, tidyverse/dplyr, pharmaverse/formatters,
-    tidyverse/ggplot2, r-lib/lifecycle, daroczig/logger,
-    rstudio/shinyvalidate, pharmaverse/teal.code,
+    pharmaverse/teal, pharmaverse/teal.picks, pharmaverse/teal.slice,
+    pharmaverse/teal.transform, mllg/checkmate, tidyverse/dplyr,
+    pharmaverse/formatters, tidyverse/ggplot2, r-lib/lifecycle,
+    daroczig/logger, rstudio/shinyvalidate, pharmaverse/teal.code,
     pharmaverse/teal.logger, pharmaverse/teal.reporter,
-    pharmaverse/teal.widgets, pharmaverse/tern,
-    tidyverse/tidyr, yihui/knitr, insightsengineering/nestcolor,
-    rstudio/rmarkdown, rstudio/shinytest2, pharmaverse/teal.data,
-    r-lib/testthat, r-lib/withr
+    pharmaverse/teal.widgets, pharmaverse/tern, tidyverse/tidyr,
+    yihui/knitr, insightsengineering/nestcolor, rstudio/rmarkdown,
+    rstudio/shinytest2, pharmaverse/teal.data, r-lib/testthat, r-lib/withr
 Config/Needs/website: insightsengineering/nesttemplate
 Config/roxygen2/version: 8.1.2
 Encoding: UTF-8
